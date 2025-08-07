@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      #box {
+        width: 50px;
+        height: 50px;
+        border: 10px solid rgb(191, 103, 103);
+        border-radius: 50%;
+        position: relative;
+
+        animation: load infinite forwards 5s;
+      }
+
+      @keyframes load {
+        0% {
+          left: 0;
+          border: 10px solid rgb(146, 26, 26);
+
+          transform: scale(1) rotate(0deg);
+        }
+        25% {
+          left: 100px;
+          border: 10px solid rgb(138, 191, 103);
+
+          transform: scale(1.2) rotate(45deg);
+        }
+        50% {
+          left: 200px;
+          border: 10px solid rgb(112, 103, 191);
+
+          transform: scale(1.2) rotate(80deg);
+        }
+        75% {
+          left: 300px;
+          border: 10px solid rgb(15, 29, 177);
+
+          transform: scale(1.2) rotate(120deg);
+        }
+        100% {
+          left: 400px;
+          border: 10px solid rgb(173, 103, 191);
+
+          transform: scale(1.2) rotate(180deg);
+        }
+      }
+
+
+
+
+
+      #spin{
+
+
+        background-color: rgb(222, 222, 235);
+        border-radius: 10px ;
+        border: 10px solid orange;
+
+        height: 50px;
+        width: 50px;
+        position: relative;
+
+        animation: spin 1s infinite  ;
+      }
+
+      @keyframes spin {
+
+        from{
+
+            left:50px;
+            transform: rotate(0deg);
+            opacity: 0;
+        }
+
+        to{
+            left: 50px;
+            opacity: 1;
+            transform: rotate(360deg);
+        }
+        
+      }
+    </style>
+  </head>
+  <body>
+    <div id="box" class="spin"></div>
+
+
+    <div id="spin"></div>
+  </body>
+</html>
